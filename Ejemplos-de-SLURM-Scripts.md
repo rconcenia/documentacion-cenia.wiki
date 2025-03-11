@@ -1,7 +1,7 @@
 # Ejemplos Slurm Scripts
 A continuación se muestran los siguentes scripts que tienen el objetivo de servir como base para tu código.
 
-Se encuentran disponibles en la carpeta  [samples](/doc/samples).
+Se encuentran disponibles en la carpeta  [samples](/samples).
 
 ## Un Proceso
 Este script tiene la estructura básica para hacer correr un programa en *SLURM*.
