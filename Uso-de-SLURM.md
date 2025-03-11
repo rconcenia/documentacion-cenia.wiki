@@ -29,7 +29,8 @@ Existe documentación para cada comando en la página oficial de *SLURM*. Alguno
 
 ### [sinfo](https://slurm.schedmd.com/sinfo.html)
 Imprime información sobre las particiones del cluster y sus estados.
-##### Ejemplo:
+
+**Ejemplo:**
 ```
 user@kraken:~$ sinfo
 PARTITION  AVAIL  TIMELIMIT  NODES  STATE NODELIST
@@ -45,7 +46,9 @@ all           up 3-00:00:00      1   idle kraken
 ### [squeue](https://slurm.schedmd.com/squeue.html)
 Permite ver el estado de los trabajos que se encuentran en la cola de Slurm.
 Además es posile filtrar la información del trabajo por usuario usando el parametro ```-u [usuario]```.
-##### Ejemplo:
+
+
+**Ejemplo:**
 ```
 user@kraken:~$ squeue
              JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
@@ -63,7 +66,8 @@ user@kraken:~$ squeue
 
 ### sq (Comando creado por nosotros en CENIA)
 Es una versión mejorada de squeue
-##### Ejemplo:
+
+**Ejemplo:**
 ```
 user@kraken:~$ sq
 
@@ -85,7 +89,8 @@ user@kraken:~$ sq
 ### [srun](https://slurm.schedmd.com/srun.html)
 Envía un trabajo iterativo a la cola de ejecución de Slurm.
 Se debe definir el parametro ```-n [numero]``` para definir el numero de ejecucciones paralelas.
-##### Ejemplo:
+
+**Ejemplo:**
 ```
 $ srun -n 2 python main.py
 ```
@@ -93,7 +98,7 @@ $ srun -n 2 python main.py
 ### [sbatch](https://slurm.schedmd.com/sbatch.html)
 Permite añadir un trabajo a a cola de Slurm.
 
-##### Ejemplo:
+**Ejemplo:**
 ```
 $ cat script.sh
 #!/bin/bash
@@ -134,7 +139,8 @@ Submitted batch job 60
 
 ### [scancel](https://slurm.schedmd.com/scancel.html)
 Permite cancelar un trabajo por su JobID
-##### Ejemplo:
+
+**Ejemplo:**
 ```
 $ sbatch script.sh
 Submitted batch job 14
@@ -143,7 +149,8 @@ $ scancel 14
 ```
 ### [scontrol](https://slurm.schedmd.com/scontrol.html)
 Es usado para ver o modificar el estado de un trabajo.
-##### Ejemplo:
+
+**Ejemplo:**
 ```
 $ sbatch script.sh
 Submitted batch job 29
@@ -158,7 +165,7 @@ $ scontrol release 29
 ### sshow <jobid> (Comando creado por nosotros en CENIA)
 Es usado para ver información relevante de un trabajo
 
-##### Ejemplo:
+**Ejemplo:**
 ```
 $ sshow 250
 
@@ -196,7 +203,7 @@ StdOut     : /home/username/logs/250-4294967294-dummy.log
 ### sfree (Comando creado por nosotros en CENIA)
 Es usado para saber qué recursos hay disponibles en el cluster
 
-##### Ejemplo:
+**Ejemplo:**
 ```
 $ sfree
 
@@ -262,7 +269,7 @@ Es importante conocer los flags que puedes utilizar para una adecuada administra
 
 Para restringir el tiempo que correrá un trabajo se hace uso de [--time](https://slurm.schedmd.com/sbatch.html)  donde se específica el tiempo mínimo y máximo que tiene permitido correr dentro del cluster. Por un lado, si el tiempo solicitado no es suficiente el programa será cortado y los resultados se perderán.  Por otro lado, si el tiempo específicado es demasiado el trabajo permanecerá en la cola por mucho tiempo mientras el scheduler busca los recursos que solicitó, además, una vez asignados los recursos otros programas no podrán acceder a ellos afectando la eficiencia de la administración de Slurm.
 
-##### Ejemplo:
+**Ejemplo:**
 Al incluir la siguiente línea en el script el tiempo máximo serán dos horas.
 
 ```
@@ -281,7 +288,7 @@ A pesar que hay muchos cores dentro de la GPU estos no son compatibles con el es
 
 Para solicitar el uso de gpu en tu trabajo se utilizan --gres=gpu ó --gres=gpu:N donde N es el número de gpus por nodo.
 
-##### Ejemplo:
+**Ejemplo:**
 ```
 #SBATCH -t 0-2:00                               # time (D-HH:MM)
 #SBATCH -N 4
