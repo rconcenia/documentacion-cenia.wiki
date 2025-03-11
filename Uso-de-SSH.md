@@ -37,7 +37,7 @@ Puedes ingresar un passphrase durante la creación de la llave para que se te so
 
 Esto creará un par público/privado de llaves en el directorio `.ssh` en tu carpeta de usuario. El output de `ssh-keygen` te dirá el nombre de los archivos de las llaves.
 
-## 2.2 Copiando la llave SSH al clúster
+### 2.2 Copiando la llave SSH al clúster
 
 Una vez tengas tus llaves SSH debes copiar tu llave pública al clúster. Este es el archivo terminado en .pub creado en el paso anterior. Suponiendo que la llave está en `.ssh/id_ed25519.pub` solo debes correr:
 
