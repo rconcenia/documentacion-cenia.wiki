@@ -18,7 +18,7 @@
 
 # Acceso al Cluster
 
-No se deben ejecutar procesos complejos que consuman recursos de cómputo en el nodo de inicio de sesión (kraken). Este nodo es un recurso compartido disponible para admitir clústeres de E/S externos, así como la compilación básica y la interacción con el administrador de recursos. Los usuarios que incumplan esta política estarán sujetos a penalizaciones.
+- No se deben ejecutar procesos complejos que consuman recursos de cómputo en el nodo de inicio de sesión (kraken). Este nodo es un recurso compartido disponible para admitir clústeres de E/S externos, así como la compilación básica y la interacción con el administrador de recursos. Los usuarios que incumplan esta política estarán sujetos a penalizaciones.
 
 # Uso de Almacenamiento
 
