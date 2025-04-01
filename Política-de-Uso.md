@@ -23,9 +23,9 @@
 # Uso de Almacenamiento
 
 - Los usuarios del cluster IALAB tienen acceso a ciertos tipos de almacenamiento con cuotas máximas de uso:
-  - Home: almacenamiento pequeño y personal. Pensado para guardar código y ambientes virtuales. Cuota de 10 GB por usuario.
-  - Workspaces: almacenamiento de alta velocidad temporal y particular a cada nodo. Los datos de entrenamiento leídos por un experimento deben ser almacenados en este tipo de almacenamiento.
-  - NAS: almacenamiento de baja velocidad pero mayor capacidad. Cuota de 200 GB máximo por usuario.
+  - **Home**: almacenamiento pequeño y personal. Pensado para guardar código y ambientes virtuales. Cuota de 10 GB por usuario.
+  - **Workspaces**: almacenamiento de alta velocidad temporal y particular a cada nodo. Los datos de entrenamiento leídos por un experimento deben ser almacenados en este tipo de almacenamiento.
+  - **NAS**: almacenamiento de baja velocidad pero mayor capacidad. Accesible a través del directorio **storage** en el home. Cuota de 200 GB máximo por usuario.
   - Estas directrices de almacenamiento son claves para el buen funcionamiento del cluster, por lo que se harán cumplir estrictamente.
 - Se puede solicitar un aumento temporal en la cuota de almacenamiento. Éste durará por un semestre o a discreción del equipo de administración si es que existen requisitos de almacenamiento de otros usuarios. Al final del semestre se consultará con el usuario si sigue requiriendo el espacio. En caso de no responder en 14 días, se asumirá que la cuota no es necesaria y se revertirá a la cuota por defecto.
 - Sólo se deben almacenar datos relevantes para proyectos activos.
